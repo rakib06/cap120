@@ -1,5 +1,8 @@
 # cap120
 
+<img width="712" height="759" alt="image" src="https://github.com/user-attachments/assets/43ce4fb3-a6fd-404d-8e00-218fbd6a57c5" />
+
+
 What's in the guide (all 19 sections, each with the "why" and trade-offs): the complete path from Windows pre-flight → partitioning → BIOS → install → hardening → Docker/GPU → AI stack → databases → monitoring → remote access → performance → backups → security & AI toolkits → folder layout → automation → go-live checklist.
 A few decisions I made deliberately, since they shape everything else:
 
